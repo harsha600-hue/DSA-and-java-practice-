@@ -9,7 +9,8 @@ public class Practice {
 
         //call methods
         //sn.CountEvenNumber(nums);   
-        sn.Highest(nums);
+        //sn.Highest(nums);
+        sn.Reverse(nums);
     }}
 
 
@@ -36,9 +37,15 @@ public void Highest(int[] nums){
     }  System.out.println("the highest of all numbers is "+max);
 }
 
+//Given an integer array nums, return the elements in reverse order.
+public void Reverse(int[] nums){
+    for(int i=nums.length-1; i<nums.length; i--){
+        System.out.println(nums[i]);
+    }
+    // alternate methods to return the array reversed is to either use an arraylist or use a temp array 
+}
+
 //
-
-
 
 }
 
