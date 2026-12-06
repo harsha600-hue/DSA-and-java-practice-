@@ -5,12 +5,13 @@ public class Practice {
         Solution sn= new Solution();
 
         //initializing data
-        int nums[]= {9,2,4,1,3,5,6,2,3};
+        int nums[]= {8,9,2,3,6,7,4,5};
 
         //call methods
         //sn.CountEvenNumber(nums);   
         //sn.Highest(nums);
-        sn.Reverse(nums);
+        //sn.Reverse(nums);
+        sn.OddSum(nums);
     }}
 
 
@@ -45,7 +46,15 @@ public void Reverse(int[] nums){
     // alternate methods to return the array reversed is to either use an arraylist or use a temp array 
 }
 
-//
+//Given an integer array nums, calculate and return the sum of all odd numbers. If there are no odd numbers, return 0.
+public void OddSum(int[] nums){
+    int sum=0;
+    for(int i=0; i<nums.length; i++){
+        if(nums[i]%2!=0){
+            sum=sum+nums[i];
+        }
+    } System.out.println("the sum of odd numbers is "+sum);
+}
 
 }
 
